@@ -1,0 +1,2 @@
+[0.043s] Invoking command in '/home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_client -- -j16 -l16
+[4.893s] [ 50%] [32mBuilding CXX object CMakeFiles/client_main.dir/main.cpp.o[0m

@@ -1,0 +1,44 @@
+[0.036s] Invoking command in '/home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arz-1017/ros2_ws/src/examples/rclcpp/services/minimal_client -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arz-1017/ros2_ws/install/examples_rclcpp_minimal_client
+[1.106s] -- The C compiler identification is GNU 13.3.0
+[1.107s] -- The CXX compiler identification is GNU 13.3.0
+[1.107s] -- Detecting C compiler ABI info
+[1.107s] -- Detecting C compiler ABI info - done
+[1.107s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.107s] -- Detecting C compile features
+[1.107s] -- Detecting C compile features - done
+[1.107s] -- Detecting CXX compiler ABI info
+[1.107s] -- Detecting CXX compiler ABI info - done
+[1.107s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.107s] -- Detecting CXX compile features
+[1.107s] -- Detecting CXX compile features - done
+[1.108s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.108s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.108s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.108s] -- Found example_interfaces: 0.12.0 (/opt/ros/jazzy/share/example_interfaces/cmake)
+[1.108s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.108s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.108s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.108s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.108s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.140s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.140s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.262s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.286s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.316s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.412s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.563s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.563s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.563s] -- Configured cppcheck include dirs: 
+[1.563s] -- Configured cppcheck exclude dirs and/or files: 
+[1.569s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.569s] -- Configured cpplint exclude dirs and/or files: 
+[1.570s] -- Added test 'lint_cmake' to check CMake code style
+[1.570s] -- Added test 'uncrustify' to check C / C++ code style
+[1.570s] -- Configured uncrustify additional arguments: 
+[1.570s] -- Added test 'xmllint' to check XML markup files
+[1.570s] -- Configuring done (1.5s)
+[1.585s] -- Generating done (0.0s)
+[1.590s] -- Build files have been written to: /home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_client
+[1.625s] Invoked command in '/home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_client' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arz-1017/ros2_ws/src/examples/rclcpp/services/minimal_client -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arz-1017/ros2_ws/install/examples_rclcpp_minimal_client
+[1.625s] Invoking command in '/home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_client -- -j16 -l16
+[1.722s] [ 50%] [32mBuilding CXX object CMakeFiles/client_main.dir/main.cpp.o[0m

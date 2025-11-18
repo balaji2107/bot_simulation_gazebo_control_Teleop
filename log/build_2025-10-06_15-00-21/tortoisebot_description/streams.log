@@ -1,0 +1,20 @@
+[0.518s] Invoking command in '/home/arz-1017/ros2_ws/src/tortoisebot_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/build/tortoisebot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tortoisebot_description build --build-base /home/arz-1017/ros2_ws/build/tortoisebot_description/build install --record /home/arz-1017/ros2_ws/build/tortoisebot_description/install.log --single-version-externally-managed install_data
+[0.691s] running egg_info
+[0.703s] writing ../../build/tortoisebot_description/tortoisebot_description.egg-info/PKG-INFO
+[0.703s] writing dependency_links to ../../build/tortoisebot_description/tortoisebot_description.egg-info/dependency_links.txt
+[0.703s] writing requirements to ../../build/tortoisebot_description/tortoisebot_description.egg-info/requires.txt
+[0.703s] writing top-level names to ../../build/tortoisebot_description/tortoisebot_description.egg-info/top_level.txt
+[0.729s] reading manifest file '../../build/tortoisebot_description/tortoisebot_description.egg-info/SOURCES.txt'
+[0.730s] writing manifest file '../../build/tortoisebot_description/tortoisebot_description.egg-info/SOURCES.txt'
+[0.730s] running build
+[0.730s] running build_py
+[0.730s] running install
+[0.734s] running install_lib
+[0.747s] running install_data
+[0.748s] copying launch/display.launch.py -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description/launch
+[0.748s] running install_egg_info
+[0.761s] removing '/home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages/tortoisebot_description-0.0.0-py3.12.egg-info' (and everything under it)
+[0.762s] Copying ../../build/tortoisebot_description/tortoisebot_description.egg-info to /home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages/tortoisebot_description-0.0.0-py3.12.egg-info
+[0.762s] running install_scripts
+[0.848s] writing list of installed files to '/home/arz-1017/ros2_ws/build/tortoisebot_description/install.log'
+[0.864s] Invoked command in '/home/arz-1017/ros2_ws/src/tortoisebot_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/build/tortoisebot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tortoisebot_description build --build-base /home/arz-1017/ros2_ws/build/tortoisebot_description/build install --record /home/arz-1017/ros2_ws/build/tortoisebot_description/install.log --single-version-externally-managed install_data

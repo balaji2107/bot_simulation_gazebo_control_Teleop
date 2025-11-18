@@ -1,0 +1,46 @@
+[0.037s] Invoking command in '/home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_action_server': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arz-1017/ros2_ws/src/examples/rclcpp/actions/minimal_action_server -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arz-1017/ros2_ws/install/examples_rclcpp_minimal_action_server
+[1.101s] -- The C compiler identification is GNU 13.3.0
+[1.101s] -- The CXX compiler identification is GNU 13.3.0
+[1.101s] -- Detecting C compiler ABI info
+[1.101s] -- Detecting C compiler ABI info - done
+[1.101s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.102s] -- Detecting C compile features
+[1.102s] -- Detecting C compile features - done
+[1.102s] -- Detecting CXX compiler ABI info
+[1.102s] -- Detecting CXX compiler ABI info - done
+[1.102s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.102s] -- Detecting CXX compile features
+[1.102s] -- Detecting CXX compile features - done
+[1.102s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.102s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.102s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.102s] -- Found example_interfaces: 0.12.0 (/opt/ros/jazzy/share/example_interfaces/cmake)
+[1.102s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.103s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.103s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.103s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.103s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.141s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.142s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.257s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.282s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.315s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.412s] -- Found rclcpp_action: 28.1.11 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.432s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.579s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.581s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.581s] -- Configured cppcheck include dirs: 
+[1.581s] -- Configured cppcheck exclude dirs and/or files: 
+[1.582s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.582s] -- Configured cpplint exclude dirs and/or files: 
+[1.583s] -- Added test 'lint_cmake' to check CMake code style
+[1.586s] -- Added test 'uncrustify' to check C / C++ code style
+[1.586s] -- Configured uncrustify additional arguments: 
+[1.586s] -- Added test 'xmllint' to check XML markup files
+[1.589s] -- Configuring done (1.5s)
+[1.617s] -- Generating done (0.0s)
+[1.623s] -- Build files have been written to: /home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_action_server
+[1.650s] Invoked command in '/home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_action_server' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arz-1017/ros2_ws/src/examples/rclcpp/actions/minimal_action_server -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arz-1017/ros2_ws/install/examples_rclcpp_minimal_action_server
+[1.653s] Invoking command in '/home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_action_server': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/arz-1017/ros2_ws/build/examples_rclcpp_minimal_action_server -- -j16 -l16
+[1.773s] [ 25%] [32mBuilding CXX object CMakeFiles/action_server_not_composable.dir/not_composable.cpp.o[0m
+[1.795s] [ 50%] [32mBuilding CXX object CMakeFiles/action_server_member_functions.dir/member_functions.cpp.o[0m

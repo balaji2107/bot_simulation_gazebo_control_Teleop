@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing tortoisebot_description.egg-info/PKG-INFO
+writing dependency_links to tortoisebot_description.egg-info/dependency_links.txt
+writing requirements to tortoisebot_description.egg-info/requires.txt
+writing top-level names to tortoisebot_description.egg-info/top_level.txt
+reading manifest file 'tortoisebot_description.egg-info/SOURCES.txt'
+writing manifest file 'tortoisebot_description.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages/tortoisebot-description.egg-link (link to .)
+
+Installed /home/arz-1017/ros2_ws/build/tortoisebot_description
+running symlink_data
+symbolically linking /home/arz-1017/ros2_ws/build/tortoisebot_description/resource/tortoisebot_description -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/ament_index/resource_index/packages
+symbolically linking /home/arz-1017/ros2_ws/build/tortoisebot_description/package.xml -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description
+symbolically linking /home/arz-1017/ros2_ws/build/tortoisebot_description/urdf/tortoisebot.urdf -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description/urdf

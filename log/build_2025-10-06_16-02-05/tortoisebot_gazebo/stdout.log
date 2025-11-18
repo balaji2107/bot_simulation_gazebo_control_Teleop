@@ -1,0 +1,14 @@
+running develop
+running egg_info
+writing tortoisebot_gazebo.egg-info/PKG-INFO
+writing dependency_links to tortoisebot_gazebo.egg-info/dependency_links.txt
+writing requirements to tortoisebot_gazebo.egg-info/requires.txt
+writing top-level names to tortoisebot_gazebo.egg-info/top_level.txt
+reading manifest file 'tortoisebot_gazebo.egg-info/SOURCES.txt'
+writing manifest file 'tortoisebot_gazebo.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arz-1017/ros2_ws/install/tortoisebot_gazebo/lib/python3.12/site-packages/tortoisebot-gazebo.egg-link (link to .)
+
+Installed /home/arz-1017/ros2_ws/build/tortoisebot_gazebo
+running symlink_data
+symbolically linking /home/arz-1017/ros2_ws/build/tortoisebot_gazebo/worlds/empty1.sdf -> /home/arz-1017/ros2_ws/install/tortoisebot_gazebo/share/tortoisebot_gazebo/worlds

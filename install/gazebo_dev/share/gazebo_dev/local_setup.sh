@@ -1,0 +1,1 @@
+/home/arz-1017/ros2_ws/build/gazebo_dev/ament_cmake_environment_hooks/local_setup.sh

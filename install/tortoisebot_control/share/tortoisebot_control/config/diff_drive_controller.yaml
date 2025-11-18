@@ -1,0 +1,50 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100 # Match publish_rate for consistency
+    use_sim_time: true
+    
+    # --- Controllers to load on startup ---
+    # List the names of the controllers defined below
+    # and the interfaces they require.
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+# --- Joint State Broadcaster Configuration ---
+# Note: This block is technically optional if only the "type" is defined above,
+# but it's good practice to keep it consistent.
+joint_state_broadcaster:
+  ros__parameters:
+    extra_joints: [] # Add other joints if needed
+
+# --- Differential Drive Controller Configuration ---
+diff_drive_controller:
+  ros__parameters:
+    type: diff_drive_controller/DiffDriveController
+    
+    # --- Robot Kinematics (Your Existing Parameters) ---
+    left_wheel_names: ["left_wheel_joint"]
+    right_wheel_names: ["right_wheel_joint"]
+    wheel_separation: 1.05
+    wheel_radius: 0.4
+    
+    # --- Timing & Topics (Your Existing Parameters) ---
+    cmd_vel_timeout: 0.5
+    publish_rate: 50.0
+    use_stamped_vel: false
+
+    # --- Limits (Your Existing Parameters) ---
+    linear:
+      x:
+        has_velocity_limits: true
+        max_velocity: 2.0
+        has_acceleration_limits: true
+        max_acceleration: 1.0
+
+    angular:
+      z:
+        has_velocity_limits: true
+        max_velocity: 4.0
+        has_acceleration_limits: true
+        max_acceleration: 2.0

@@ -1,0 +1,41 @@
+[0.010s] Invoking command in '/home/arz-1017/ros2_ws/build/gazebo_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo:/home/arz-1017/ros2_ws/install/tortoisebot_description:/home/arz-1017/ros2_ws/install/tortoisebot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/install/gazebo_msgs/lib/python3.12/site-packages:/home/arz-1017/ros2_ws/build/tortoisebot_description:/home/arz-1017/ros2_ws/build/tortoisebot_control:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo/lib/python3.12/site-packages:/home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages:/home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/arz-1017/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros -DCMAKE_INSTALL_PREFIX=/home/arz-1017/ros2_ws/install/gazebo_ros
+[0.019s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.157s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.161s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[0.177s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.183s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.190s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.199s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.207s] [0mCMake Deprecation Warning at /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig.cmake:37 (message):
+[0.207s]   Package 'gazebo_dev' is deprecated (This package has been deprecated as of
+[0.207s]   January 2025 with Gazebo classic 11 reaching
+[0.207s] 
+[0.207s]         end-of-life. Users are highly encouraged to migrate to the new Gazebo
+[0.207s]         using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+[0.207s] Call Stack (most recent call first):
+[0.207s]   CMakeLists.txt:26 (find_package)
+[0.207s] 
+[0.207s] [0m
+[0.207s] -- Found gazebo_dev: 3.9.0 (/home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake)
+[0.215s] [31mCMake Error at /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package):
+[0.215s]   By not providing "Findgazebo.cmake" in CMAKE_MODULE_PATH this project has
+[0.215s]   asked CMake to find a package configuration file provided by "gazebo", but
+[0.215s]   CMake did not find one.
+[0.215s] 
+[0.215s]   Could not find a package configuration file provided by "gazebo" with any
+[0.215s]   of the following names:
+[0.215s] 
+[0.215s]     gazeboConfig.cmake
+[0.215s]     gazebo-config.cmake
+[0.215s] 
+[0.215s]   Add the installation prefix of "gazebo" to CMAKE_PREFIX_PATH or set
+[0.215s]   "gazebo_DIR" to a directory containing one of the above files.  If "gazebo"
+[0.215s]   provides a separate development package or SDK, be sure it has been
+[0.216s]   installed.
+[0.216s] Call Stack (most recent call first):
+[0.216s]   /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig.cmake:47 (include)
+[0.216s]   CMakeLists.txt:26 (find_package)
+[0.216s] 
+[0.216s] [0m
+[0.216s] -- Configuring incomplete, errors occurred!
+[0.219s] Invoked command in '/home/arz-1017/ros2_ws/build/gazebo_ros' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo:/home/arz-1017/ros2_ws/install/tortoisebot_description:/home/arz-1017/ros2_ws/install/tortoisebot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/install/gazebo_msgs/lib/python3.12/site-packages:/home/arz-1017/ros2_ws/build/tortoisebot_description:/home/arz-1017/ros2_ws/build/tortoisebot_control:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo/lib/python3.12/site-packages:/home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages:/home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/arz-1017/ros2_ws/src/gazebo_ros_pkgs/gazebo_ros -DCMAKE_INSTALL_PREFIX=/home/arz-1017/ros2_ws/install/gazebo_ros

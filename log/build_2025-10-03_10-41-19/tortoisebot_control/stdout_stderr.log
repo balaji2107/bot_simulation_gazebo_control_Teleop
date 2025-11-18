@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing tortoisebot_control.egg-info/PKG-INFO
+writing dependency_links to tortoisebot_control.egg-info/dependency_links.txt
+writing entry points to tortoisebot_control.egg-info/entry_points.txt
+writing requirements to tortoisebot_control.egg-info/requires.txt
+writing top-level names to tortoisebot_control.egg-info/top_level.txt
+reading manifest file 'tortoisebot_control.egg-info/SOURCES.txt'
+writing manifest file 'tortoisebot_control.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages/tortoisebot-control.egg-link (link to .)
+Installing tortoisebot_control script to /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/tortoisebot_control
+
+Installed /home/arz-1017/ros2_ws/build/tortoisebot_control
+running symlink_data

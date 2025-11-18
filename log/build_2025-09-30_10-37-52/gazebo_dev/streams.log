@@ -1,0 +1,29 @@
+[0.017s] Invoking command in '/home/arz-1017/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo:/home/arz-1017/ros2_ws/install/tortoisebot_description:/home/arz-1017/ros2_ws/install/tortoisebot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arz-1017/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev -DCMAKE_INSTALL_PREFIX=/home/arz-1017/ros2_ws/install/gazebo_dev
+[0.169s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.175s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.244s] -- Configuring done (0.2s)
+[0.247s] -- Generating done (0.0s)
+[0.249s] -- Build files have been written to: /home/arz-1017/ros2_ws/build/gazebo_dev
+[0.317s] Invoked command in '/home/arz-1017/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo:/home/arz-1017/ros2_ws/install/tortoisebot_description:/home/arz-1017/ros2_ws/install/tortoisebot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arz-1017/ros2_ws/src/gazebo_ros_pkgs/gazebo_dev -DCMAKE_INSTALL_PREFIX=/home/arz-1017/ros2_ws/install/gazebo_dev
+[0.318s] Invoking command in '/home/arz-1017/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo:/home/arz-1017/ros2_ws/install/tortoisebot_description:/home/arz-1017/ros2_ws/install/tortoisebot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/arz-1017/ros2_ws/build/gazebo_dev -- -j16 -l16
+[0.349s] Invoked command in '/home/arz-1017/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo:/home/arz-1017/ros2_ws/install/tortoisebot_description:/home/arz-1017/ros2_ws/install/tortoisebot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/arz-1017/ros2_ws/build/gazebo_dev -- -j16 -l16
+[0.357s] Invoking command in '/home/arz-1017/ros2_ws/build/gazebo_dev': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo:/home/arz-1017/ros2_ws/install/tortoisebot_description:/home/arz-1017/ros2_ws/install/tortoisebot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/arz-1017/ros2_ws/build/gazebo_dev
+[0.364s] -- Install configuration: ""
+[0.364s] -- Execute custom install script
+[0.364s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/ament_index/resource_index/package_run_dependencies/gazebo_dev
+[0.364s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/ament_index/resource_index/parent_prefix_path/gazebo_dev
+[0.364s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/environment/ament_prefix_path.sh
+[0.364s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/environment/ament_prefix_path.dsv
+[0.364s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/environment/path.sh
+[0.364s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/environment/path.dsv
+[0.365s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/local_setup.bash
+[0.365s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/local_setup.sh
+[0.365s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/local_setup.zsh
+[0.365s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/local_setup.dsv
+[0.365s] -- Symlinking: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.dsv
+[0.372s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/ament_index/resource_index/packages/gazebo_dev
+[0.372s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_dev-extras.cmake
+[0.372s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig.cmake
+[0.372s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/cmake/gazebo_devConfig-version.cmake
+[0.372s] -- Up-to-date symlink: /home/arz-1017/ros2_ws/install/gazebo_dev/share/gazebo_dev/package.xml
+[0.374s] Invoked command in '/home/arz-1017/ros2_ws/build/gazebo_dev' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arz-1017/ros2_ws/install/tortoisebot_gazebo:/home/arz-1017/ros2_ws/install/tortoisebot_description:/home/arz-1017/ros2_ws/install/tortoisebot_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/arz-1017/ros2_ws/build/gazebo_dev

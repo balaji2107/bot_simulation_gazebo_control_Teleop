@@ -1,0 +1,18 @@
+[0.797s] Invoking command in '/home/arz-1017/ros2_ws/build/tortoisebot_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/build/tortoisebot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arz-1017/ros2_ws/build/tortoisebot_description/build --no-deps symlink_data --force
+[1.023s] running develop
+[1.158s] running egg_info
+[1.171s] writing tortoisebot_description.egg-info/PKG-INFO
+[1.171s] writing dependency_links to tortoisebot_description.egg-info/dependency_links.txt
+[1.171s] writing requirements to tortoisebot_description.egg-info/requires.txt
+[1.171s] writing top-level names to tortoisebot_description.egg-info/top_level.txt
+[1.200s] reading manifest file 'tortoisebot_description.egg-info/SOURCES.txt'
+[1.200s] writing manifest file 'tortoisebot_description.egg-info/SOURCES.txt'
+[1.215s] running build_ext
+[1.215s] Creating /home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages/tortoisebot-description.egg-link (link to .)
+[1.215s] 
+[1.215s] Installed /home/arz-1017/ros2_ws/build/tortoisebot_description
+[1.215s] running symlink_data
+[1.216s] symbolically linking /home/arz-1017/ros2_ws/build/tortoisebot_description/resource/tortoisebot_description -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/ament_index/resource_index/packages
+[1.216s] symbolically linking /home/arz-1017/ros2_ws/build/tortoisebot_description/package.xml -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description
+[1.216s] symbolically linking /home/arz-1017/ros2_ws/build/tortoisebot_description/urdf/tortoisebot.urdf -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description/urdf
+[1.239s] Invoked command in '/home/arz-1017/ros2_ws/build/tortoisebot_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/build/tortoisebot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arz-1017/ros2_ws/install/tortoisebot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arz-1017/ros2_ws/build/tortoisebot_description/build --no-deps symlink_data --force

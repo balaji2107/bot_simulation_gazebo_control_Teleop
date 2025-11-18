@@ -1,0 +1,17 @@
+running egg_info
+writing ../../build/tortoisebot_description/tortoisebot_description.egg-info/PKG-INFO
+writing dependency_links to ../../build/tortoisebot_description/tortoisebot_description.egg-info/dependency_links.txt
+writing requirements to ../../build/tortoisebot_description/tortoisebot_description.egg-info/requires.txt
+writing top-level names to ../../build/tortoisebot_description/tortoisebot_description.egg-info/top_level.txt
+reading manifest file '../../build/tortoisebot_description/tortoisebot_description.egg-info/SOURCES.txt'
+writing manifest file '../../build/tortoisebot_description/tortoisebot_description.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying package.xml -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description
+creating /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description/launch
+copying launch/display.launch.py -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description/launch
+creating /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description/urdf
+copying urdf/tortoisebot.urdf.xacro -> /home/arz-1017/ros2_ws/install/tortoisebot_description/share/tortoisebot_description/urdf

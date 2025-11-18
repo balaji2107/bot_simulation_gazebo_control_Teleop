@@ -1,0 +1,1 @@
+/home/arz-1017/ros2_ws/build/gazebo_msgs/rosidl_generator_cpp/gazebo_msgs/srv/detail/apply_body_wrench__traits.hpp

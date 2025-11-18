@@ -1,0 +1,33 @@
+[0.649s] Invoking command in '/home/arz-1017/ros2_ws/build/tortoisebot_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/build/tortoisebot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/arz-1017/ros2_ws/build/tortoisebot_control/build
+[0.844s] running develop
+[0.978s] Removing /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages/tortoisebot-control.egg-link (link to .)
+[1.000s] Invoked command in '/home/arz-1017/ros2_ws/build/tortoisebot_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/build/tortoisebot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/arz-1017/ros2_ws/build/tortoisebot_control/build
+[1.001s] Invoking command in '/home/arz-1017/ros2_ws/src/tortoisebot_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/build/tortoisebot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tortoisebot_control build --build-base /home/arz-1017/ros2_ws/build/tortoisebot_control/build install --record /home/arz-1017/ros2_ws/build/tortoisebot_control/install.log --single-version-externally-managed install_data --force
+[1.169s] running egg_info
+[1.182s] writing ../../build/tortoisebot_control/tortoisebot_control.egg-info/PKG-INFO
+[1.182s] writing dependency_links to ../../build/tortoisebot_control/tortoisebot_control.egg-info/dependency_links.txt
+[1.182s] writing entry points to ../../build/tortoisebot_control/tortoisebot_control.egg-info/entry_points.txt
+[1.182s] writing requirements to ../../build/tortoisebot_control/tortoisebot_control.egg-info/requires.txt
+[1.182s] writing top-level names to ../../build/tortoisebot_control/tortoisebot_control.egg-info/top_level.txt
+[1.208s] reading manifest file '../../build/tortoisebot_control/tortoisebot_control.egg-info/SOURCES.txt'
+[1.208s] adding license file 'LICENSE'
+[1.209s] writing manifest file '../../build/tortoisebot_control/tortoisebot_control.egg-info/SOURCES.txt'
+[1.209s] running build
+[1.209s] running build_py
+[1.209s] running install
+[1.213s] running install_lib
+[1.227s] creating /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages/tortoisebot_control
+[1.227s] copying /home/arz-1017/ros2_ws/build/tortoisebot_control/build/lib/tortoisebot_control/tortoisebot_control.py -> /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages/tortoisebot_control
+[1.227s] copying /home/arz-1017/ros2_ws/build/tortoisebot_control/build/lib/tortoisebot_control/__init__.py -> /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages/tortoisebot_control
+[1.227s] byte-compiling /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages/tortoisebot_control/tortoisebot_control.py to tortoisebot_control.cpython-312.pyc
+[1.227s] byte-compiling /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages/tortoisebot_control/__init__.py to __init__.cpython-312.pyc
+[1.227s] running install_data
+[1.227s] copying resource/tortoisebot_control -> /home/arz-1017/ros2_ws/install/tortoisebot_control/share/ament_index/resource_index/packages
+[1.227s] copying package.xml -> /home/arz-1017/ros2_ws/install/tortoisebot_control/share/tortoisebot_control
+[1.227s] copying config/diff_drive_controller.yaml -> /home/arz-1017/ros2_ws/install/tortoisebot_control/share/tortoisebot_control/config
+[1.228s] running install_egg_info
+[1.242s] Copying ../../build/tortoisebot_control/tortoisebot_control.egg-info to /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages/tortoisebot_control-0.0.0-py3.12.egg-info
+[1.242s] running install_scripts
+[1.328s] Installing tortoisebot_control script to /home/arz-1017/ros2_ws/install/tortoisebot_control/lib/tortoisebot_control
+[1.328s] writing list of installed files to '/home/arz-1017/ros2_ws/build/tortoisebot_control/install.log'
+[1.353s] Invoked command in '/home/arz-1017/ros2_ws/src/tortoisebot_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arz-1017/ros2_ws/build/tortoisebot_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arz-1017/ros2_ws/install/tortoisebot_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tortoisebot_control build --build-base /home/arz-1017/ros2_ws/build/tortoisebot_control/build install --record /home/arz-1017/ros2_ws/build/tortoisebot_control/install.log --single-version-externally-managed install_data --force
